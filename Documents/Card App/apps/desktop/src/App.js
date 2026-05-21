@@ -46,7 +46,7 @@ function App() {
     } catch (error) {
       console.error('[CARDS] Load error:', error);
     }
-  }, []);
+  }, [SERVER_URL]);
 
   // ======================
   // LOAD SCAN COUNT
