@@ -1,0 +1,135 @@
+╔════════════════════════════════════════════════════════════════════════╗
+║                                                                        ║
+║         🎯 DIGITAL BUSINESS CARDS - QUICK START (5 MINUTES) 🎯         ║
+║                                                                        ║
+╚════════════════════════════════════════════════════════════════════════╝
+
+EASIEST SETUP EVER - Just follow these 3 steps!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 1: RUN THE INSTALLER (2 MINUTES)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Double-click this file:
+   📄 install.bat
+
+OR if you want guided setup:
+   📄 setup.bat
+
+The installer will:
+   ✓ Check Node.js is installed
+   ✓ Download & install everything automatically
+   ✓ Create configuration files
+   ✓ Tell you when it's done
+
+Just wait 2-3 minutes, then press any key.
+
+⚠️ If it says "Node.js is not installed":
+   1. Download from: https://nodejs.org
+   2. Install (default settings)
+   3. Restart your computer
+   4. Run install.bat again
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 2: ADD YOUR SUPABASE CREDENTIALS (2 MINUTES)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+A. Get Supabase credentials:
+   1. Go to: https://supabase.com
+   2. Click "Sign Up" (free forever plan)
+   3. Create new project
+   4. Go to: Settings > API
+   5. Copy two things:
+      • Project URL (like https://xxxxx.supabase.co)
+      • anon public key (starts with eyJ...)
+
+B. Add credentials to your app:
+   1. Open folder: Card App
+   2. Open folder: apps
+   3. Open folder: web
+   4. Open file: .env (with Notepad)
+   5. Replace the placeholder values with your credentials
+   6. Save and close
+
+The file should look like:
+   PORT=5000
+   SUPABASE_URL=https://your-project-id.supabase.co
+   SUPABASE_KEY=eyJxxxxxxxxxxxxx...
+
+Done! You don't need to do anything else.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+STEP 3: LAUNCH THE APP (30 SECONDS)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Double-click:
+   📄 launch.bat
+
+What happens:
+   ✓ Two terminal windows open (leave them running)
+   ✓ Desktop app launches in a new window
+   ✓ You're ready to create cards!
+
+If it's taking too long, wait 30 more seconds.
+The first launch starts both servers automatically.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+DONE! 🎉 NOW YOU CAN:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Create digital business cards
+✓ Customize backgrounds and logos
+✓ Generate QR codes
+✓ Share with anyone
+✓ Track how many times they scan it
+
+EVERY TIME YOU WANT TO USE THE APP:
+   Just double-click: launch.bat
+
+That's it!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 FILES YOU JUST LEARNED ABOUT:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+First Time:           Every Time After:
+   install.bat  ──>      launch.bat
+   setup.bat
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+❓ QUICK HELP:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem: "Node.js not found"
+   → Download and install from nodejs.org
+
+Problem: App won't launch
+   → Try running setup.bat again
+
+Problem: "Cannot find module"
+   → Delete node_modules folder and run install.bat again
+
+Need more help?
+   → See TROUBLESHOOTING.md file
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📖 NEXT: Open and Read These Files
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+After setup is done:
+   1. README.md - Understand what the app does
+   2. LAUNCHER_GUIDE.md - Create desktop shortcut (optional)
+   3. DEPLOYMENT.md - How to deploy to production (later)
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+👉 RIGHT NOW: Go run install.bat!
+
+You're just 3 steps away from using your app! 🚀

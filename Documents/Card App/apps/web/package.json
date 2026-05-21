@@ -1,0 +1,22 @@
+{
+  "name": "digital-business-cards-web",
+  "version": "1.0.0",
+  "description": "Web server for viewing digital business cards",
+  "private": true,
+  "dependencies": {
+    "@supabase/ssr": "^0.10.2",
+    "@supabase/supabase-js": "^2.103.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "qrcode": "^1.5.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "start": "node src/index.js",
+    "build": "echo 'Build step for Next.js or Vite will go here'"
+  }
+}
